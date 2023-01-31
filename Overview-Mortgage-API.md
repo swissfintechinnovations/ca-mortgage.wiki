@@ -8,4 +8,4 @@ The transmitted data also allows the immediate retrieval of further API calls fr
 
 
 ## Guidelines
-We offer guidelines to improve and uniform our coding and documentation style. Please read them carefully. You can find our guidelines on the project toplevel (`swissfintechinnovations/.github/CONTRIBUTING.md`).
+We offer guidelines to improve and uniform our coding and documentation style. Please read them carefully. You can find our guidelines on the [project toplevel Wiki](https://github.com/swissfintechinnovations/.github/wiki) (`swissfintechinnovations/.github`).
