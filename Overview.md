@@ -1,5 +1,3 @@
-# Mortgages - Overview
-
 This page covers the business domain Mortgages of the banking business area Loans.
 
 ## Business Cases
