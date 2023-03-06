@@ -12,8 +12,8 @@ The next diagram provides a more detailed description of the workflow, including
 ![OverviewNewMortgage](https://user-images.githubusercontent.com/116151702/215802933-45e94a9d-ce20-4e84-8baf-a334b024fbfe.png)
 
 ### New Mortgage – Detailed Description
-The next diagram provides a more detailed description of the workflow, including all API endpoints needed to provide the functionality (use case) of applying for a new mortgage. This diagram can be used to determine which endpoints need to be implemented by the TPP to provide this workflow.  
-![DetailedNewMortgage](https://user-images.githubusercontent.com/116151702/215803408-03cd07ad-9fd4-4b3b-a749-a33bcdc9e34a.png)
+The next diagram provides a more detailed description of the workflow, including all API endpoints needed to provide the functionality (use case) of applying for a new mortgage. This diagram can be used to determine which endpoints need to be implemented by the TPP to provide this workflow.
+![Mortgages-NewMortgage](https://user-images.githubusercontent.com/116151702/223057137-f03f8112-53db-4cf9-bfe4-c995a204b351.png)  
 
 A TPP, which wants to provide the functionality of new mortgages, must implement the following endpoint:
 * [GET]  /mortgages/products
@@ -34,7 +34,7 @@ The second use case describes how to extend an existing mortgage. In this case, 
 
 ### Show Mortgage and Extend – Detailed Description
 The next diagram provides a more detailed description of the workflow to extend the mortgage. The following diagram can be used to determine which endpoints need to be implemented by the TPP to provide this workflow.
-![DetailedShowMortgageAndExtend](https://user-images.githubusercontent.com/116151702/215805043-0e3ed925-63ac-42b2-b045-d35b818dc8f6.png)
+![Mortgages-ShowMortgagesAndExtend](https://user-images.githubusercontent.com/116151702/223057267-7788879c-72a4-49ee-8d1b-e93a7feb8347.png)
 
 A TPP, which wants to provide the functionality of new mortgages, must implement the following endpoint:
 * [GET]   /mortgages
