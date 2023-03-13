@@ -18,13 +18,18 @@ The following principles apply to the approach:
 (A) <br/> Requirements Gathering (2m+) | (B) <br/> Scoping / Decision about new Release (workshop) | (C) <br/> Iterative Elaboration of concrete API definitions (4m+) | (D) <br/> Release new Major Version (Info by email)
 :--: | :--: | :--: | :--:
 
-## Implication to the FI, TPP Release Management
-_to be discussed and detailed_
+## Review process within SFTI Mortgage API Alignment Group
+“No brainer” Minor changes (backwards compatible)
+ →  SFTI only
+
+“unsure” Minor changes (backwards compatible)
+ →  Another FI / TPP (e.g. MP) & SFTI
+
+Major changes or if SFTI thinks it makes sense
+ →  Another FI / TPP (e.g. MP) & SFTI  → afterwards discussion in a mortgage meeting.
 
 ## Roadmap
-* Release v3: 2021 - 2022
-* Release v4: 2022 - 2023
+* Release v3: Nov/22
+* Release v4: ~ Q3/23
 
-## Current Release Developments
-![ReleaseMgmt](https://user-images.githubusercontent.com/116151702/215800533-01392bac-aea6-472f-8709-20862bc321ff.png)
 
