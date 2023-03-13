@@ -19,14 +19,11 @@ The following principles apply to the approach:
 :--: | :--: | :--: | :--:
 
 ## Review process within SFTI Mortgage API Alignment Group
-“No brainer” Minor changes (backwards compatible)
- →  SFTI only
+* “No brainer” Minor changes (backwards compatible) →  SFTI only
 
-“unsure” Minor changes (backwards compatible)
- →  Another FI / TPP (e.g. MP) & SFTI
+* “unsure” Minor changes (backwards compatible) →  Another FI / TPP (e.g. MP) & SFTI
 
-Major changes or if SFTI thinks it makes sense
- →  Another FI / TPP (e.g. MP) & SFTI  → afterwards discussion in a mortgage meeting.
+* Major changes or if SFTI thinks it makes sense  →  Another FI / TPP (e.g. MP) & SFTI. Mandatory: discussion in a mortgage meeting.
 
 ## Roadmap
 * Release v3: Nov/22
