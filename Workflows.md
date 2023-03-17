@@ -1,5 +1,16 @@
 This page aims to provide an overview of how to use the ca-mortgage API. It explains Third Party Providers (TPP) the workflow of different use cases the standardized mortgage may support and which endpoints need to be implemented by the TPP to support a specific use case.
 
+## Introduction
+First, we provide an overview where the ca-mortgage API is used. The API unifies and facilitates the process of making offers and order mortgages. Beside ordering mortgage directly a customer may reach out to a TTP, which negotiates offers (for the customers) with the interface of different FIs. 
+
+![image](https://user-images.githubusercontent.com/116151702/225868852-b09ca755-d7bb-47ac-aa3c-15c61f5e0da4.png)
+
+**Possibility 1:**
+The customer reaches out for a FI directly. For every offer the customer provides a new request, which is determined by the requirements of each FI. A lot of customer interaction is required. No TPP is needed.
+
+**Possibility 2+3:**
+The customer makes a request to the TPP once. The TPP negotiates offers in the background with the FIs without further customer action. This negotiation is done via a common interface that different FIs have implemented. The Common API provides this uniform interface, which enables automation on the part of the TPPs. In the end, the TPP returns to the customer with the negotiated offers. The customer can then also select an offer via the TPP and conclude a binding offer with a FI.
+
 ## Use Case I: New Mortgage
 
 The first use case describes how customers choose between available mortgages and order a new one. To walk through this process the customer requests a list of available mortgages, provides information about the property and the applicant, requests financing and order, and at the end decides whether and which order the customer would like to fulfill. All these steps are guided by the TPP, which asks the customer to provide the required information and transmit provided data to the mortgage administrator (e.g. bank).
