@@ -3,7 +3,7 @@ This page aims to provide an overview of how to use the ca-mortgage API. It expl
 ## Introduction
 First, we provide an overview where the ca-mortgage API is used. The API unifies and facilitates the process of making offers and order mortgages. Beside ordering mortgage directly a customer may reach out to a TTP, which negotiates offers (for the customers) with the interface of different FIs. 
 
-![image](https://user-images.githubusercontent.com/116151702/226313711-4ecba450-3012-4957-b7e4-ae9e0d6812bb.png)
+![image](https://user-images.githubusercontent.com/116151702/226361589-9a18f9bb-15fe-4fee-a3a1-590fb48b0723.png)
 
 **Possibility 1:**
 The customer reaches out for a FI directly. For every offer the customer provides a new request, which is determined by the requirements of each FI. A lot of customer interaction is required. No TPP is needed. There are two different ways in which the user can interact with the FI: Either the bank provides a Self Service portal, where the user can provide information and request offers. Or the FI implements the front-end for their own customer service representatives trough the common API specification.
