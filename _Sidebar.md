@@ -9,7 +9,11 @@
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
 **API Standardisation Recommendations**
-
+- [Mortgage API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Mortgage-API-Description)
+- [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
+- [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
+- [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
+- [Release Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
 
 **Repo Wikis**
 - [general wiki](https://github.com/swissfintechinnovations/.github/wiki)
