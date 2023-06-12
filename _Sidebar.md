@@ -8,6 +8,9 @@
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
+**Documentation**
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
+
 **API Standardisation Recommendations**
 - [Mortgage API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Mortgage-API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
