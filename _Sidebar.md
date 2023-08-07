@@ -7,9 +7,13 @@
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
-
-**Documentation**
+[
+**Documentation**](https://fort-it.atlassian.net/browse/CTRLINF-26?focusedCommentId=10952)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
+
+**Versioning Management**
+- [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
+- [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
 
 **API Standardisation Recommendations**
 - [Mortgage API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Mortgage-API-Description)
