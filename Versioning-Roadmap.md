@@ -9,7 +9,7 @@
 ### Release v4.0.0
 tbd
 
-- xx
+- New Enum in Matrimonial Property Scheme [#135](https://github.com/swissfintechinnovations/ca-mortgage/pull/135)
 
 --- 
 
