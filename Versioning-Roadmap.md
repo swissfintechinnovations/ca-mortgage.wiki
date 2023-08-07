@@ -1,0 +1,79 @@
+## 2024
+
+![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
+(Example, to be defined and aligned with SPS, Release Cycle FI)
+
+- v4.0.0 - dd. mmm 24 : [description]
+
+
+### Release v4.0.0
+tbd
+
+- xx
+
+--- 
+
+## 2023
+
+![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
+(Example)
+
+- v3.4.1 - xx. Aug 23 : infrastructure improvement
+- v3.4.0 - 6. Jun 23 : minor release
+- v3.3.0 - 6. Jun 23 : minor release
+- v3.2.0 - 30. Jan 23 : minor release
+
+### Release v3.4.1
+
+No API Spec changes. This release introduces only structural and infrastructure improvements.
+
+- move GitHub Action yamllint locally to repo, config stays globally stored at _[.github](https://github.com/swissfintechinnovations/.github/blob/main/workflows/.yamllint)_ repo
+- initialize release GitHub Action for further releases and define release process
+
+
+### Release v3.4.0 -- latest
+
+- fix yaml lint issues
+- redesign readme 
+- add license
+- fix sematic errors from SwaggerUI
+
+
+### Release v3.3.0
+
+- add references
+
+
+### Release v3.2.0
+
+- add descriptions
+- replacement including credit increase
+- new Enum in Matrimonial Property Scheme
+
+
+---
+
+## 2022
+
+- v3.1.0 - 20. Dec 22 : minor release
+- v3.0.1 - 15. Nov 22 : bugfix release
+- v3.0.0 - 4. Nov 22 : major release
+
+### Release v3.1.0
+
+- Amortizations as an own object
+- InsuranceSum in UsedAssets
+- Style fixes
+
+
+### Release v3.0.1
+
+- fix version in specification
+
+
+### Release v3.0.0
+
+- latest major release (stable)
+
+
+---
