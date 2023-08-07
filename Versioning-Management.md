@@ -25,3 +25,5 @@ When a scheduled release date is reached the following steps are performed to en
 ## Deprecated Versions
 SFTI encourages all parties to implement and deploy new versions of the common Mortgage API. SFTI also recommends which API versions will be deprecated. Normally, this means that the last two major versions should be supported, and in the case of a new major release, the corresponding major version is marked as deprecated.
 Deprecated versions should not be supported anymore and one should consider to upgrade to a later version, in best case the [latest version](https://github.com/swissfintechinnovations/ca-mortgage/releases/latest). 
+
+An announcement will be made on github discussion before a version is tagged as deprecated. After that, members will have 2 weeks to submit objections. If any concerns are valid, the deadline will be postponed, otherwise the version will be tagged as deprecated as announced. 
