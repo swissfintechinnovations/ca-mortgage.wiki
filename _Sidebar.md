@@ -11,7 +11,7 @@
 
 
 **Versioning Management**
-- [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
+- [Version Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
 - [Planning](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
 
