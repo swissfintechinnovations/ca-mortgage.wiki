@@ -11,13 +11,14 @@
 **Documentation**](https://fort-it.atlassian.net/browse/CTRLINF-26?focusedCommentId=10952)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
 
-**Versioning Management**
-- [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
-- [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
-
 **API specific Information**
 - [Mortgage API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Mortgage-API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
 - [Release Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
+
+**Versioning Management**
+- [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
+- [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
+
