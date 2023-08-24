@@ -15,7 +15,7 @@
 - [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
 - [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
 
-**API Standardisation Recommendations**
+**API specific Information**
 - [Mortgage API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Mortgage-API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
