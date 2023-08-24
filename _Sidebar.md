@@ -8,10 +8,10 @@
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
-- [Release Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
 
 
 **Versioning Management**
+- [Release Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Release-Management)
 - [Versioning Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Management)
 - [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Versioning-Roadmap)
 
