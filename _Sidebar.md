@@ -10,7 +10,7 @@
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
 
 
-**Versioning Management**
+**Version Management**
 - [Version Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Version-Management)
 - [Planning](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Roadmap)
