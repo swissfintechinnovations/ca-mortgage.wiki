@@ -21,6 +21,8 @@
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
-[
-**Documentation**](https://fort-it.atlassian.net/browse/CTRLINF-26?focusedCommentId=10952)
+
+<!---
+[**Documentation**](https://fort-it.atlassian.net/browse/CTRLINF-26?focusedCommentId=10952)
+--->
 
