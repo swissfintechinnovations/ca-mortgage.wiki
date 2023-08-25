@@ -1,7 +1,6 @@
 ## 2024
-(example picture)
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
-(Example, to be defined and aligned with SPS, Release Cycle FI)
+**(Example, to be defined and aligned with SPS, Release Cycle FI)**
 
 - v4.0.0 - dd. mmm 24 : [description]
 
@@ -16,7 +15,7 @@ tbd
 ## 2023
 (example picture)
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
-(Example)
+* (Example)
 
 - v3.4.1 - xx. Aug 23 : infrastructure improvement
 - v3.4.0 - 6. Jun 23 : minor release
