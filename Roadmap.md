@@ -1,5 +1,5 @@
 ## 2024
-
+(example picture)
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example, to be defined and aligned with SPS, Release Cycle FI)
 
@@ -14,7 +14,7 @@ tbd
 --- 
 
 ## 2023
-
+(example picture)
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 (Example)
 
