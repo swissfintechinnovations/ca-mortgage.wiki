@@ -17,7 +17,7 @@ tbd
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 * (Example)
 
-- v3.4.1 - xx. Aug 23 : infrastructure improvement
+- v3.4.1 - 25. Aug 23 : infrastructure improvement
 - v3.4.0 - 6. Jun 23 : minor release
 - v3.3.0 - 6. Jun 23 : minor release
 - v3.2.0 - 30. Jan 23 : minor release
