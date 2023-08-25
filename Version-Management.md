@@ -26,7 +26,6 @@ The following principles apply to the approach:
 * Major changes or if SFTI thinks it makes sense  →  Another FI / TPP (e.g. MP) & SFTI. Mandatory: discussion in a mortgage meeting.
 
 ## Roadmap
-* Release v3: Nov/22
-* Release v4: ~ Q3/23
+https://github.com/swissfintechinnovations/ca-mortgage/wiki/Roadmap
 
 
