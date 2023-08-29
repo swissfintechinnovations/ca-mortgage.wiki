@@ -2,15 +2,12 @@
 - [Home](https://github.com/swissfintechinnovations/ca-mortgage/wiki)
 
 
-**API specific Information**
+**API specific Documentation**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
 - [API Description](https://github.com/swissfintechinnovations/ca-mortgage/wiki/API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
-
-**Documentation**
-- [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
 
 **Version Management**
 - [Version Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Version-Management)
