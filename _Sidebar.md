@@ -9,6 +9,8 @@
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
 
+**Documentation**
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Swagger-Editor)
 
 **Version Management**
 - [Version Management](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Version-Management)
@@ -21,8 +23,4 @@
 - [Naming Conventions](https://github.com/swissfintechinnovations/.github/wiki/Naming-Conventions)
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
-
-<!---
-[**Documentation**](https://fort-it.atlassian.net/browse/CTRLINF-26?focusedCommentId=10952)
--->
 
