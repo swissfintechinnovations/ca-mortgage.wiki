@@ -26,6 +26,11 @@ tbd
 - v3.3.0 - 6. Jun 23 : minor release
 - v3.2.0 - 30. Jan 23 : minor release
 
+
+### Release v3.5.0
+
+- Add new emumerations of Wuest standard.
+
 ### Release v3.4.1
 
 No API Spec changes. This release introduces only structural and infrastructure improvements.
