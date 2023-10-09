@@ -18,14 +18,8 @@ The following principles apply to the approach:
 (A) <br/> Requirements Gathering (2m+) | (B) <br/> Scoping / Decision about new Release (workshop) | (C) <br/> Iterative Elaboration of concrete API definitions (4m+) | (D) <br/> Release new Major Version (Info by email)
 :--: | :--: | :--: | :--:
 
-## Review process within SFTI Mortgage API Alignment Group
-* “No brainer” Minor changes (backwards compatible) →  SFTI only
 
-* “unsure” Minor changes (backwards compatible) →  Another FI / TPP (e.g. MP) & SFTI
 
-* Major changes or if SFTI thinks it makes sense  →  Another FI / TPP (e.g. MP) & SFTI. Mandatory: discussion in a mortgage meeting.
 
-## Roadmap
-https://github.com/swissfintechinnovations/ca-mortgage/wiki/Roadmap
 
 
