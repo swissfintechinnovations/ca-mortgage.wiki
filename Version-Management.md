@@ -1,10 +1,3 @@
-The Mortgage API is currently available in version 2, in which various requirements of the current implementation projects have been considered.
-
-Due to the fact that now productive implementations of the Mortgage API are in use and further features requests are available, a formal development and release process shall be established. The goals are:
-* Ensure further development as generic as possible (without limiting specifics from individual parties).
-* Ensure continuity and stability of major releases that have already been released.
-* Ensuring efficient cooperation (synergy leveraging) of involved, interested parties.
-
 ## Approach
 The following principles apply to the approach:
 * Major releases every 6 - 12 months (or longer).
