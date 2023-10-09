@@ -26,6 +26,13 @@ When a scheduled release date is reached the following steps are performed to en
 - **3 days before** release, optional: Create release draft and get 'go' from all members
 - On the **day of release**: Release will be published
 
+## Review process within SFTI Mortgage API Alignment Group
+
+* “No brainer” Minor changes (backwards compatible) →  SFTI only
+
+* “unsure” Minor changes (backwards compatible) →  Another FI / TPP (e.g. MP) & SFTI
+
+* Major changes or if SFTI thinks it makes sense  →  Another FI / TPP (e.g. MP) & SFTI. Mandatory: discussion in a mortgage meeting.
 
 ## Deprecated Versions
 SFTI encourages all parties to implement and deploy new versions of the common Mortgage API. SFTI also recommends which API versions will be deprecated. Normally, this means that the last two major versions should be supported, and in the case of a new major release, the corresponding major version is marked as deprecated.
