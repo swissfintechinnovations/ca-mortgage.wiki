@@ -1,9 +1,5 @@
 **Draft**  
 
-## Versioning methodology
-
-For the versioning management we use semantic versioning. If you need more information please consider our [API versioning Wiki page](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning).
-
 ## Goals
 The Mortgage API is currently available in a version for which various requirements of the current implementation projects have been considered.
 Due to the fact that now productive implementations of the Mortgage API are in use and further features requests are available, a formal development and release process has been established. The goals are:
