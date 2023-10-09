@@ -15,6 +15,20 @@ Versions will be planned one year ahead. Every end of year, November, a Version 
 
 All parties are bound to the defined Major release dates. Minor release dates can be omitted or postponed if there are justified reasons. Bugfix release are made ad-hoc whenever they are needed.
 
+
+## Approach
+The following principles apply to the approach:
+* Major releases every 6 - 12 months (or longer).
+* After each major release, ideas, core requirements for new features can be submitted to the SFTI Confluence page. This gathering takes at least 2 months each time.
+* Every two months the gathered ideas and core requirements are discussed in a workshop and if appropriate a decision is made on the direction of the new major release.
+* The realisation of a new major release is controlled via GitHub (pull requests, reviews, releases).
+* Interested SFTI members take on the elaboration of concrete changes and enhancements and submit them as pull requests via GitHub.
+* Major releases will not only contain new features, but also e.g. changes to the data architecture which are not backward compatible (see [Common API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning), [Semantic Versioning 2.0.0](http://semver.org/)).
+* Since two major releases can take 1-2 or more years, it will be useful for implementing FIs and TPPs to support both the current major release and the previous major release.
+
+(A) <br/> Requirements Gathering (2m+) | (B) <br/> Scoping / Decision about new Release (workshop) | (C) <br/> Iterative Elaboration of concrete API definitions (4m+) | (D) <br/> Release new Major Version (Info by email)
+:--: | :--: | :--: | :--:
+
 ## Version Release
 When a scheduled release date is reached the following steps are performed to ensure a reviewed and high quality release:
 
