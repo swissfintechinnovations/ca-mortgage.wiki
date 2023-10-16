@@ -20,6 +20,7 @@ tbd
 (example picture)
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 
+- v3.6.0 - 16. Oct 23 : minor technical changes, changed codeowners
 - v3.5.0 - 29. Aug 23 : Add heat production enums of Wuest standard
 - v3.4.1 - 25. Aug 23 : infrastructure improvement
 - v3.4.0 - 6. Jun 23 : minor release
