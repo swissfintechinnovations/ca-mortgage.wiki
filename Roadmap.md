@@ -27,9 +27,18 @@ tbd
 - v3.2.0 - 30. Jan 23 : minor release
 
 
-### Release v3.5.0 -- latest
+### Release v3.6.0 -- latest
 
-- Add new emumerations of Wuest standard.
+- Assigned [Stream Lead Group](https://github.com/orgs/swissfintechinnovations/teams/stream-lead-mortgage) as code owners
+- Support links to images or other resources
+- Support for Advertiser information
+- Change _propertyObjectId_'s type to String
+
+
+### Release v3.5.0
+
+- Add new emumerations of Wuest standard
+
 
 ### Release v3.4.1
 
