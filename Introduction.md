@@ -1,4 +1,3 @@
-## Introduction
 SFTI’s Open Banking common-API raises the efficiency in the real-estate financing world, specifically, mortgage financing. As an example, mortgage brokers use the API to request mortgage offers from financial institutes (FI) such as banks or insurances. Standard mortgage requests can be transmitted, checked and returned between the parties, by means of POST and GET calls, in such a standardized way, that an immediate binding offer can be issues by the financial institute, without an employee having to check the request.  
 
 The API can be used in two steps: in a first step, an indicative, non-binding offer can be requested; only after an employee has checked a request, a binding offer is sent back. Secondly, immediate binding offers for standard cases are possible, without an employee checking the request. Within any offer request, required documents are transmitted to the FI and an offer can be returned as a PDF.  
