@@ -109,10 +109,12 @@ _Remark: Interface for register-based mortgage note distribution or address data
 * The third-party provider provides a periodic mortgage statement to the customer
 
 
-## Diagram
+## Diagrams
+###Overview
+
 ![Mortgage-UseCases drawio](https://user-images.githubusercontent.com/116151702/215793316-7798342b-974b-47a5-9648-e121b89f66f8.png)
 
-## Use Case Category - Existing Mortgages
+### Use Case Category - Existing Mortgages
 ![ExistingMortgages](https://user-images.githubusercontent.com/116151702/215793879-82b1fad1-1fc4-4855-bdf4-89244b9a624b.png)
 
 **Customer Core Use Cases**
@@ -129,7 +131,7 @@ _Remark: Interface for register-based mortgage note distribution or address data
 * /mortgages/v[x]  
     (e.g. /mortgages/v1 where v1 is the major version 1 of the API)
 
-## Use Case Category - Mortgages Application
+### Use Case Category - Mortgages Application
 ![MortgagesApplication](https://user-images.githubusercontent.com/116151702/215795139-3b5f32c9-807c-4d4e-a1fa-f7cdc611783e.png)
 
 **Customer Core Use Cases**
@@ -153,7 +155,7 @@ _Remark: Interface for register-based mortgage note distribution or address data
 * /mortgages/v[x]/applications  
     (e.g. /mortgages/v1/applications where v1 is the major version 1 of the API)
 
-## Use Case Category - Products & Orders
+### Use Case Category - Products & Orders
 ![Products Order](https://user-images.githubusercontent.com/116151702/215796475-c49ae704-380c-44b5-b215-6d17f122e045.png)
 
 **Customer Core Use Cases**
