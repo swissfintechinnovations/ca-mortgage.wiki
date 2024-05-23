@@ -3,7 +3,6 @@
 
 
 **API specific Documentation**
-- [Introduction](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Introduction)
 - [Overview](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-mortgage/wiki/Workflows)
