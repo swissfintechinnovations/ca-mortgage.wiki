@@ -10,9 +10,11 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 
 ### Release v4.0.0
-tbd
 
 - New Enum in Matrimonial Property Scheme [#135](https://github.com/swissfintechinnovations/ca-mortgage/pull/135)
+- Added EWID as PropertyIdentifier [#179](https://github.com/swissfintechinnovations/ca-mortgage/pull/179)
+- Linked additional properties to the respective mortgage [#177](https://github.com/swissfintechinnovations/ca-mortgage/pull/177)
+- Adopted API spec to naming conventions [#178](https://github.com/swissfintechinnovations/ca-mortgage/pull/178)
 
 --- 
 
