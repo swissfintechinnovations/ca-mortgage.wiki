@@ -15,6 +15,8 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - Added EWID as PropertyIdentifier [#179](https://github.com/swissfintechinnovations/ca-mortgage/pull/179)
 - Linked additional properties to the respective mortgage [#177](https://github.com/swissfintechinnovations/ca-mortgage/pull/177)
 - Adopted API spec to naming conventions [#178](https://github.com/swissfintechinnovations/ca-mortgage/pull/178)
+- Extra attributes for parking and garages [#181](https://github.com/swissfintechinnovations/ca-mortgage/pull/181)
+- Cursor based Pagination [#182](https://github.com/swissfintechinnovations/ca-mortgage/pull/182)
 
 --- 
 
