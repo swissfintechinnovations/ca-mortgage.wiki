@@ -6,10 +6,9 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
 **(Example, to be defined and aligned with SPS, Release Cycle FI)**
 
-- v4.0.0 - dd. mmm 24 : [description]
+- v4.0.0 - 18. Nov 24 : [description]
 
-
-### Release v4.0.0
+### Release v4.0.0 -- latest
 
 - New Enum in Matrimonial Property Scheme [#135](https://github.com/swissfintechinnovations/ca-mortgage/pull/135)
 - Added EWID as PropertyIdentifier [#179](https://github.com/swissfintechinnovations/ca-mortgage/pull/179)
@@ -17,6 +16,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - Adopted API spec to naming conventions [#178](https://github.com/swissfintechinnovations/ca-mortgage/pull/178)
 - Extra attributes for parking and garages [#181](https://github.com/swissfintechinnovations/ca-mortgage/pull/181)
 - Cursor based Pagination [#182](https://github.com/swissfintechinnovations/ca-mortgage/pull/182)
+
 
 --- 
 
@@ -32,7 +32,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - v3.2.0 - 30. Jan 23 : minor release
 
 
-### Release v3.6.0 -- latest
+### Release v3.6.0
 
 - Assigned [Stream Lead Group](https://github.com/orgs/swissfintechinnovations/teams/stream-lead-mortgage) as code owners
 - Support links to images or other resources
