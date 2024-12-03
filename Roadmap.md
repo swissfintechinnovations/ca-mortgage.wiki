@@ -1,7 +1,6 @@
 Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infrastructure automations for API versioning releases rely on the structre of this page and its name. For more details see [SFTI GitHub Actions](https://github.com/swissfintechinnovations/.github/wiki/Github-Actions).
--
 
---
+---
 
 ## 2025
 ![Roadmap](https://github.com/user-attachments/assets/917069a6-a92f-4df6-a792-7d5dd3c71da4)
