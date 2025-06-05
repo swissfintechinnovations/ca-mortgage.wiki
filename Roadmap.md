@@ -7,7 +7,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 - v4.1.0 - 05. Jun 25 : minor technical changes, extended liabilityType
 
-### Release v4.1.0 
+### Release v4.1.0 -- latest
 
 - Extended liabilityType [#190](https://github.com/swissfintechinnovations/ca-mortgage/pull/190)
 - Various refactorings
@@ -22,7 +22,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 - v4.0.0 - 18. Nov 24 : major release
 
-### Release v4.0.0 -- latest
+### Release v4.0.0
 
 - New Enum in Matrimonial Property Scheme [#135](https://github.com/swissfintechinnovations/ca-mortgage/pull/135)
 - Added EWID as PropertyIdentifier [#179](https://github.com/swissfintechinnovations/ca-mortgage/pull/179)
