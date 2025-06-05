@@ -5,15 +5,21 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 ## 2025
 ![Roadmap](https://github.com/user-attachments/assets/917069a6-a92f-4df6-a792-7d5dd3c71da4)
 
-**(Example, to be defined and aligned with SPS, Release Cycle FI)**
+- v4.1.0 - 05. Jun 25 : minor technical changes, extended liabilityType
+
+### Release v4.1.0 
+
+- Extended liabilityType [#190](https://github.com/swissfintechinnovations/ca-mortgage/pull/190)
+- Various refactorings
+- Updated README
 
 ---
 
 ## 2024
 ![Roadmap](https://github.com/swissfintechinnovations/.github/assets/116151702/e1581e60-988b-4e31-8e49-3463001de545)
-**(Example, to be defined and aligned with SPS, Release Cycle FI)**
+(Example, to be defined and aligned with SPS, Release Cycle FI)
 
-- v4.0.0 - 18. Nov 24 : [description]
+- v4.0.0 - 18. Nov 24 : major release
 
 ### Release v4.0.0 -- latest
 
