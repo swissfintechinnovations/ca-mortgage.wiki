@@ -63,7 +63,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 No API Spec changes. This release introduces only structural and infrastructure improvements.
 
-- move GitHub Action yamllint locally to repo, config stays globally stored at _[.github](https://github.com/swissfintechinnovations/.github/blob/main/workflows/.yamllint)_ repo
+- move GitHub Action yamllint locally to repo, config stays globally stored at _[.github](https://github.com/swissfintechinnovations/.github/blob/main/.github/.yamllint)_ repo
 - initialize release GitHub Action for further releases and define release process
 
 
