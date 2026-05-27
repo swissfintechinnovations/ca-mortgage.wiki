@@ -2,12 +2,23 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ---
 
+## 2026
+- v4.2.0 - 27. May 26 : minor technical changes, extended additional properties with a usage type
+
+### Release v4.2.0 -- latest
+
+- Extended additionalProperties with usageType [#196](https://github.com/swissfintechinnovations/ca-mortgage/pull/196) & [#198](https://github.com/swissfintechinnovations/ca-mortgage/pull/198)
+- OperationIds added [#195](https://github.com/swissfintechinnovations/ca-mortgage/pull/195)
+- Various technical updates and enhancements (redocly)
+
+---
+
 ## 2025
 ![Roadmap](https://github.com/user-attachments/assets/917069a6-a92f-4df6-a792-7d5dd3c71da4)
 
 - v4.1.0 - 05. Jun 25 : minor technical changes, extended liabilityType
 
-### Release v4.1.0 -- latest
+### Release v4.1.0
 
 - Extended liabilityType [#190](https://github.com/swissfintechinnovations/ca-mortgage/pull/190)
 - Various refactorings
