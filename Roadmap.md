@@ -11,6 +11,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 - OperationIds added [#195](https://github.com/swissfintechinnovations/ca-mortgage/pull/195)
 - Various technical updates and enhancements (redocly)
 
+
 ---
 
 ## 2025
